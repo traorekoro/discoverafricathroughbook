@@ -60,9 +60,9 @@ export default function ContactPage() {
   }
 
   return (
-    <div className="w-full bg-background">
-      <div className="container max-w-2xl space-y-12 px-4 py-16 md:px-6 md:py-24">
-        <div className="space-y-6 text-center">
+    <div className="w-full bg-background py-16 md:py-24">
+      <div className="container grid max-w-4xl grid-cols-1 gap-12 px-4 md:grid-cols-2 md:px-6">
+        <div className="space-y-8">
           <div className="space-y-2">
             <h1 className="font-headline text-4xl font-bold tracking-tight text-primary md:text-5xl">
               Contactez-nous
@@ -73,11 +73,11 @@ export default function ContactPage() {
               recontacterons.
             </p>
           </div>
-          <div className="inline-block space-y-4 pt-4 text-left">
-            <div className="flex items-start gap-3">
-              <Mail className="mt-1 h-5 w-5 flex-shrink-0 text-primary" />
-              <div className="flex flex-col">
-                <span className="font-semibold">Email</span>
+          <div className="space-y-4">
+            <div className="flex items-start gap-4">
+              <Mail className="mt-1 h-6 w-6 flex-shrink-0 text-primary" />
+              <div>
+                <h3 className="font-semibold">Email</h3>
                 <a
                   href="mailto:contact@africabooks.com"
                   className="text-muted-foreground hover:text-primary"
@@ -86,19 +86,19 @@ export default function ContactPage() {
                 </a>
               </div>
             </div>
-            <div className="flex items-start gap-3">
-              <MapPin className="mt-1 h-5 w-5 flex-shrink-0 text-primary" />
-              <div className="flex flex-col">
-                <span className="font-semibold">Adresse</span>
+            <div className="flex items-start gap-4">
+              <MapPin className="mt-1 h-6 w-6 flex-shrink-0 text-primary" />
+              <div>
+                <h3 className="font-semibold">Adresse</h3>
                 <p className="text-muted-foreground">
                   123 Rue Imaginaire, Dakar, Sénégal
                 </p>
               </div>
             </div>
           </div>
-          <div className="space-y-3 pt-4">
-            <span className="block font-semibold">Suivez-nous</span>
-            <div className="flex items-center justify-center space-x-4">
+          <div className="space-y-4">
+            <h3 className="font-semibold">Suivez-nous</h3>
+            <div className="flex items-center space-x-4">
               <a
                 href="#"
                 aria-label="Twitter"
@@ -129,7 +129,7 @@ export default function ContactPage() {
             <Form {...form}>
               <form
                 onSubmit={form.handleSubmit(onSubmit)}
-                className="space-y-6 text-left"
+                className="space-y-6"
               >
                 <FormField
                   control={form.control}
