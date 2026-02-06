@@ -61,7 +61,7 @@ export default function ContactPage() {
 
   return (
     <div className="w-full bg-background">
-      <div className="container grid max-w-4xl items-center gap-12 py-16 md:grid-cols-2 md:py-24 lg:gap-16">
+      <div className="container grid max-w-4xl items-center gap-12 px-4 py-16 md:grid-cols-2 md:px-6 md:py-24 lg:gap-16">
         <div className="space-y-6">
           <div className="space-y-2">
             <h1 className="font-headline text-4xl font-bold tracking-tight text-primary md:text-5xl">
