@@ -61,8 +61,8 @@ export default function ContactPage() {
 
   return (
     <div className="w-full bg-background">
-      <div className="container grid max-w-4xl items-center gap-12 px-4 py-16 md:grid-cols-2 md:px-6 md:py-24 lg:gap-16">
-        <div className="space-y-6">
+      <div className="container max-w-2xl space-y-12 px-4 py-16 md:px-6 md:py-24">
+        <div className="space-y-6 text-center">
           <div className="space-y-2">
             <h1 className="font-headline text-4xl font-bold tracking-tight text-primary md:text-5xl">
               Contactez-nous
@@ -73,7 +73,7 @@ export default function ContactPage() {
               recontacterons.
             </p>
           </div>
-          <div className="space-y-4 pt-4">
+          <div className="inline-block space-y-4 pt-4 text-left">
             <div className="flex items-start gap-3">
               <Mail className="mt-1 h-5 w-5 flex-shrink-0 text-primary" />
               <div className="flex flex-col">
@@ -97,8 +97,8 @@ export default function ContactPage() {
             </div>
           </div>
           <div className="space-y-3 pt-4">
-            <span className="font-semibold">Suivez-nous</span>
-            <div className="flex items-center space-x-4">
+            <span className="block font-semibold">Suivez-nous</span>
+            <div className="flex items-center justify-center space-x-4">
               <a
                 href="#"
                 aria-label="Twitter"
@@ -129,7 +129,7 @@ export default function ContactPage() {
             <Form {...form}>
               <form
                 onSubmit={form.handleSubmit(onSubmit)}
-                className="space-y-6"
+                className="space-y-6 text-left"
               >
                 <FormField
                   control={form.control}
