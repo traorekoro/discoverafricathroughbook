@@ -28,8 +28,8 @@ export default function BookDetailPage({ params }: { params: { id: string } }) {
           Retour à la liste
         </Link>
       </Button>
-      <div className="grid md:grid-cols-3 lg:grid-cols-2 gap-8 lg:gap-12">
-        <div className="lg:col-span-1 md:col-span-1">
+      <div className="grid grid-cols-1 md:grid-cols-5 gap-8 lg:gap-12">
+        <div className="md:col-span-2">
           <div className="sticky top-24">
             <Image
               src={book.imageUrl}
@@ -41,11 +41,11 @@ export default function BookDetailPage({ params }: { params: { id: string } }) {
             />
           </div>
         </div>
-        <div className="md:col-span-2 lg:col-span-1">
+        <div className="md:col-span-3">
           <Badge variant="secondary" className="mb-2">
             {book.category}
           </Badge>
-          <h1 className="font-headline text-4xl md:text-5xl font-bold tracking-tight text-accent">
+          <h1 className="font-headline text-4xl md:text-5xl font-bold tracking-tight text-primary">
             {book.title}
           </h1>
           <p className="mt-2 text-xl text-muted-foreground font-semibold">
@@ -55,11 +55,16 @@ export default function BookDetailPage({ params }: { params: { id: string } }) {
 
           <Separator className="my-6" />
 
-          <div className="space-y-6 text-foreground/90 text-lg leading-relaxed">
-            <h2 className="font-headline text-2xl font-bold">Résumé</h2>
-            <p>{book.shortDescription}</p>
-            <h2 className="font-headline text-2xl font-bold">À propos du livre</h2>
+          <div className="space-y-4 text-foreground/90 text-lg leading-relaxed">
+            <h2 className="font-headline text-2xl font-bold">Description</h2>
             <p>{book.fullDescription}</p>
+          </div>
+
+          <Separator className="my-6" />
+          
+          <div className="space-y-4 text-foreground/90 text-lg leading-relaxed">
+            <h2 className="font-headline text-2xl font-bold">Ce que vous comprendrez de ce livre</h2>
+            <p>{book.whatYouWillUnderstand}</p>
           </div>
 
           <Button size="lg" asChild className="mt-8 w-full md:w-auto">

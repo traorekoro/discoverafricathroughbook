@@ -13,6 +13,7 @@ export type Book = {
   category: BookCategory;
   shortDescription: string;
   fullDescription: string;
+  whatYouWillUnderstand: string;
   imageUrl: string;
   imageHint: string;
   purchaseLink: string;
