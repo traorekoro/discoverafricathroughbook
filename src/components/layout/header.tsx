@@ -11,6 +11,20 @@ export function Header() {
             Africa Through Books
           </span>
         </Link>
+        <nav className="ml-auto flex items-center gap-4 sm:gap-6">
+          <Link
+            href="/#books"
+            className="text-sm font-medium transition-colors hover:text-primary"
+          >
+            Livres
+          </Link>
+          <Link
+            href="/contact"
+            className="text-sm font-medium transition-colors hover:text-primary"
+          >
+            Contact
+          </Link>
+        </nav>
       </div>
     </header>
   );
