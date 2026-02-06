@@ -16,7 +16,15 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { useToast } from '@/hooks/use-toast';
 import { Card, CardContent } from '@/components/ui/card';
-import { Mail, Send, User } from 'lucide-react';
+import {
+  Mail,
+  Send,
+  User,
+  Twitter,
+  Facebook,
+  Instagram,
+  MapPin,
+} from 'lucide-react';
 
 const formSchema = z.object({
   name: z.string().min(2, {
@@ -52,24 +60,67 @@ export default function ContactPage() {
   }
 
   return (
-    <div className="w-full bg-card">
-      <div className="container grid max-w-4xl items-center gap-8 py-12 md:grid-cols-2 md:py-24">
-        <div className="space-y-4">
-          <h1 className="font-headline text-4xl font-bold tracking-tight text-primary md:text-5xl">
-            Contactez-nous
-          </h1>
-          <p className="text-lg text-muted-foreground">
-            Que vous soyez auteur, lecteur ou simple curieux, nous serions ravis
-            d'échanger avec vous. Remplissez le formulaire et nous vous
-            recontacterons.
-          </p>
-          <div className="space-y-2 pt-4 text-muted-foreground">
-            <p>
-              <strong>Email:</strong> contact@africabooks.com
+    <div className="w-full bg-background">
+      <div className="container grid max-w-4xl items-center gap-12 py-16 md:grid-cols-2 md:py-24 lg:gap-16">
+        <div className="space-y-6">
+          <div className="space-y-2">
+            <h1 className="font-headline text-4xl font-bold tracking-tight text-primary md:text-5xl">
+              Contactez-nous
+            </h1>
+            <p className="text-lg text-muted-foreground">
+              Que vous soyez auteur, lecteur ou simple curieux, nous serions
+              ravis d'échanger avec vous. Remplissez le formulaire et nous vous
+              recontacterons.
             </p>
-            <p>
-              <strong>Adresse:</strong> 123 Rue Imaginaire, Dakar, Sénégal
-            </p>
+          </div>
+          <div className="space-y-4 pt-4">
+            <div className="flex items-start gap-3">
+              <Mail className="mt-1 h-5 w-5 flex-shrink-0 text-primary" />
+              <div className="flex flex-col">
+                <span className="font-semibold">Email</span>
+                <a
+                  href="mailto:contact@africabooks.com"
+                  className="text-muted-foreground hover:text-primary"
+                >
+                  contact@africabooks.com
+                </a>
+              </div>
+            </div>
+            <div className="flex items-start gap-3">
+              <MapPin className="mt-1 h-5 w-5 flex-shrink-0 text-primary" />
+              <div className="flex flex-col">
+                <span className="font-semibold">Adresse</span>
+                <p className="text-muted-foreground">
+                  123 Rue Imaginaire, Dakar, Sénégal
+                </p>
+              </div>
+            </div>
+          </div>
+          <div className="space-y-3 pt-4">
+            <span className="font-semibold">Suivez-nous</span>
+            <div className="flex items-center space-x-4">
+              <a
+                href="#"
+                aria-label="Twitter"
+                className="text-muted-foreground transition-colors hover:text-primary"
+              >
+                <Twitter className="h-6 w-6" />
+              </a>
+              <a
+                href="#"
+                aria-label="Facebook"
+                className="text-muted-foreground transition-colors hover:text-primary"
+              >
+                <Facebook className="h-6 w-6" />
+              </a>
+              <a
+                href="#"
+                aria-label="Instagram"
+                className="text-muted-foreground transition-colors hover:text-primary"
+              >
+                <Instagram className="h-6 w-6" />
+              </a>
+            </div>
           </div>
         </div>
 
