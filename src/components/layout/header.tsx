@@ -7,20 +7,20 @@ export function Header() {
       <div className="container flex h-16 max-w-screen-2xl items-center">
         <Link href="/" className="mr-6 flex items-center space-x-2">
           <BookOpen className="h-6 w-6 text-primary" />
-          <span className="font-bold font-headline inline-block text-lg">
+          <span className="font-headline inline-block text-xl">
             Africa Through Books
           </span>
         </Link>
-        <nav className="ml-auto flex items-center gap-2">
+        <nav className="ml-auto flex items-center gap-6">
           <Link
             href="/#books"
-            className="rounded-md px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:bg-muted hover:text-foreground"
+            className="text-sm font-medium text-foreground/80 transition-colors hover:text-primary"
           >
             Livres
           </Link>
           <Link
             href="/contact"
-            className="rounded-md px-3 py-2 text-sm font-medium text-foreground/80 transition-colors hover:bg-muted hover:text-foreground"
+            className="text-sm font-medium text-foreground/80 transition-colors hover:text-primary"
           >
             Contact
           </Link>
