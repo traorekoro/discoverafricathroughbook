@@ -15,6 +15,8 @@ import {
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { useToast } from '@/hooks/use-toast';
+import { Card, CardContent } from '@/components/ui/card';
+import { Mail, Send, User } from 'lucide-react';
 
 const formSchema = z.object({
   name: z.string().min(2, {
@@ -44,73 +46,107 @@ export default function ContactPage() {
     console.log(values);
     toast({
       title: 'Message Envoyé !',
-      description: 'Nous vous répondrons dès que possible.',
+      description: 'Merci ! Nous vous répondrons dès que possible.',
     });
     form.reset();
   }
 
   return (
-    <div className="container max-w-2xl py-12 md:py-24">
-      <div className="text-center mb-10">
-        <h1 className="font-headline text-4xl md:text-5xl font-bold tracking-tight text-primary">
-          Contactez-nous
-        </h1>
-        <p className="mt-4 text-lg text-muted-foreground max-w-xl mx-auto">
-          Que vous soyez auteur, lecteur ou simple curieux, nous serions ravis d'échanger avec vous.
-        </p>
-      </div>
+    <div className="w-full bg-card">
+      <div className="container grid max-w-4xl items-center gap-8 py-12 md:grid-cols-2 md:py-24">
+        <div className="space-y-4">
+          <h1 className="font-headline text-4xl font-bold tracking-tight text-primary md:text-5xl">
+            Contactez-nous
+          </h1>
+          <p className="text-lg text-muted-foreground">
+            Que vous soyez auteur, lecteur ou simple curieux, nous serions ravis
+            d'échanger avec vous. Remplissez le formulaire et nous vous
+            recontacterons.
+          </p>
+          <div className="space-y-2 pt-4 text-muted-foreground">
+            <p>
+              <strong>Email:</strong> contact@africabooks.com
+            </p>
+            <p>
+              <strong>Adresse:</strong> 123 Rue Imaginaire, Dakar, Sénégal
+            </p>
+          </div>
+        </div>
 
-      <Form {...form}>
-        <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
-          <FormField
-            control={form.control}
-            name="name"
-            render={({ field }) => (
-              <FormItem>
-                <FormLabel>Nom</FormLabel>
-                <FormControl>
-                  <Input placeholder="Votre nom complet" {...field} />
-                </FormControl>
-                <FormMessage />
-              </FormItem>
-            )}
-          />
-          <FormField
-            control={form.control}
-            name="email"
-            render={({ field }) => (
-              <FormItem>
-                <FormLabel>Email</FormLabel>
-                <FormControl>
-                  <Input placeholder="votre.email@exemple.com" {...field} />
-                </FormControl>
-                <FormMessage />
-              </FormItem>
-            )}
-          />
-          <FormField
-            control={form.control}
-            name="message"
-            render={({ field }) => (
-              <FormItem>
-                <FormLabel>Message</FormLabel>
-                <FormControl>
-                  <Textarea
-                    placeholder="Laissez-nous votre message ici..."
-                    className="resize-none"
-                    rows={6}
-                    {...field}
-                  />
-                </FormControl>
-                <FormMessage />
-              </FormItem>
-            )}
-          />
-          <Button type="submit" size="lg" className="w-full">
-            Envoyer le message
-          </Button>
-        </form>
-      </Form>
+        <Card className="shadow-lg">
+          <CardContent className="p-6">
+            <Form {...form}>
+              <form
+                onSubmit={form.handleSubmit(onSubmit)}
+                className="space-y-6"
+              >
+                <FormField
+                  control={form.control}
+                  name="name"
+                  render={({ field }) => (
+                    <FormItem>
+                      <FormLabel>Nom</FormLabel>
+                      <FormControl>
+                        <div className="relative">
+                          <User className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
+                          <Input
+                            placeholder="Votre nom complet"
+                            {...field}
+                            className="pl-10"
+                          />
+                        </div>
+                      </FormControl>
+                      <FormMessage />
+                    </FormItem>
+                  )}
+                />
+                <FormField
+                  control={form.control}
+                  name="email"
+                  render={({ field }) => (
+                    <FormItem>
+                      <FormLabel>Email</FormLabel>
+                      <FormControl>
+                        <div className="relative">
+                          <Mail className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
+                          <Input
+                            placeholder="votre.email@exemple.com"
+                            {...field}
+                            className="pl-10"
+                          />
+                        </div>
+                      </FormControl>
+                      <FormMessage />
+                    </FormItem>
+                  )}
+                />
+                <FormField
+                  control={form.control}
+                  name="message"
+                  render={({ field }) => (
+                    <FormItem>
+                      <FormLabel>Message</FormLabel>
+                      <FormControl>
+                        <Textarea
+                          placeholder="Laissez-nous votre message ici..."
+                          className="resize-none"
+                          rows={5}
+                          {...field}
+                        />
+                      </FormControl>
+                      <FormMessage />
+                    </FormItem>
+                  )}
+                />
+                <Button type="submit" size="lg" className="w-full">
+                  Envoyer le message
+                  <Send className="ml-2 h-4 w-4" />
+                </Button>
+              </form>
+            </Form>
+          </CardContent>
+        </Card>
+      </div>
     </div>
   );
 }
