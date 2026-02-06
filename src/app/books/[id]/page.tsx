@@ -21,7 +21,7 @@ export default function BookDetailPage({ params }: { params: { id: string } }) {
   }
 
   return (
-    <div className="container py-8 md:py-12">
+    <div className="container px-4 md:px-6 py-8 md:py-12">
       <Button variant="ghost" asChild className="mb-8">
         <Link href="/#books">
           <ArrowLeft className="mr-2 h-4 w-4" />

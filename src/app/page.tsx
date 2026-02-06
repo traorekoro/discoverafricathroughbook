@@ -57,7 +57,7 @@ export default function Home({
 
       {!currentCategory && (
         <section className="w-full py-12 md:py-24">
-          <div className="container">
+          <div className="container px-4 md:px-6">
             <h2 className="font-headline text-3xl md:text-4xl font-bold tracking-tight mb-8 text-center">
               Featured Selection
             </h2>
@@ -73,7 +73,7 @@ export default function Home({
           !currentCategory && 'bg-card'
         )}
       >
-        <div className="container">
+        <div className="container px-4 md:px-6">
           <h2 className="font-headline text-3xl md:text-4xl font-bold tracking-tight mb-8 text-center">
             {currentCategory || 'All Books'}
           </h2>
