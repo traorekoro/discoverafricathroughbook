@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "book-1",
+      "description": "Book Cover 1",
+      "imageUrl": "https://images.unsplash.com/photo-1740487018723-fc455293ca8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhYnN0cmFjdCUyMGNvdmVyfGVufDB8fHx8MTc3MDM4MTM0NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract cover"
+    },
+    {
+      "id": "book-2",
+      "description": "Book Cover 2",
+      "imageUrl": "https://images.unsplash.com/photo-1550895030-823330fc2551?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwYXR0ZXJuJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3NzAzODEzNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pattern background"
+    },
+    {
+      "id": "book-3",
+      "description": "Book Cover 3",
+      "imageUrl": "https://images.unsplash.com/photo-1605447302541-bd14aa1417ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsYW5kc2NhcGUlMjBwaG90b3xlbnwwfHx8fDE3NzAyNjAzODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "landscape photo"
+    },
+    {
+      "id": "book-4",
+      "description": "Book Cover 4",
+      "imageUrl": "https://images.unsplash.com/photo-1699746277651-3b1438122eaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwb3J0cmFpdCUyMHBlcnNvbnxlbnwwfHx8fDE3NzAzMzYxMTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "portrait person"
+    },
+    {
+      "id": "book-5",
+      "description": "Book Cover 5",
+      "imageUrl": "https://images.unsplash.com/photo-1759724369762-376e0a29478b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtaW5pbWFsaXN0JTIwZGVzaWdufGVufDB8fHx8MTc3MDMxODkyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist design"
+    },
+    {
+      "id": "book-6",
+      "description": "Book Cover 6",
+      "imageUrl": "https://images.unsplash.com/photo-1454117096348-e4abbeba002c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxnZW9tZXRyaWMlMjBzaGFwZXN8ZW58MHx8fHwxNzcwMjYxNjIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "geometric shapes"
+    },
+    {
+      "id": "book-7",
+      "description": "Book Cover 7",
+      "imageUrl": "https://images.unsplash.com/photo-1578403881967-084f9885be74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx2aW50YWdlJTIwbWFwfGVufDB8fHx8MTc3MDMyMTUyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage map"
+    },
+    {
+      "id": "book-8",
+      "description": "Book Cover 8",
+      "imageUrl": "https://images.unsplash.com/photo-1606885118474-c8baf907e998?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhZnJpY2FuJTIwYXJ0fGVufDB8fHx8MTc3MDM4MTM0NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "african art"
+    },
+    {
+      "id": "book-9",
+      "description": "Book Cover 9",
+      "imageUrl": "https://images.unsplash.com/photo-1701964619775-b18422290cf9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0ZXh0aWxlJTIwcGF0dGVybnxlbnwwfHx8fDE3NzAzODEzNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "textile pattern"
+    },
+    {
+      "id": "book-10",
+      "description": "Book Cover 10",
+      "imageUrl": "https://images.unsplash.com/photo-1689799980599-60c7b1846ffa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3aWxkbGlmZSUyMHBob3RvfGVufDB8fHx8MTc3MDM4MTM0NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wildlife photo"
+    },
+    {
+      "id": "book-11",
+      "description": "Book Cover 11",
+      "imageUrl": "https://images.unsplash.com/Ys-DBJeX0nE.JPG?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjaXR5c2NhcGUlMjBuaWdodHxlbnwwfHx8fDE3NzAzMDI4OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cityscape night"
+    },
+    {
+      "id": "book-12",
+      "description": "Book Cover 12",
+      "imageUrl": "https://images.unsplash.com/photo-1579783616444-4604fd2fb8f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkZXNlcnQlMjBzYW5kfGVufDB8fHx8MTc3MDM4MTM0NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desert sand"
+    }
+  ]
 }
