@@ -3,73 +3,73 @@
     {
       "id": "book-1",
       "description": "Book Cover 1",
-      "imageUrl": "https://images.unsplash.com/photo-1604213410145-54766c45987c",
+      "imageUrl": "https://images.unsplash.com/photo-1566158677696-6d8b13c8a42d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxuaWdlcmlhbiUyMHBhdHRlcm58ZW58MHx8fHwxNzcwMzkyMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "nigerian pattern"
     },
     {
       "id": "book-2",
       "description": "Book Cover 2",
-      "imageUrl": "https://images.unsplash.com/photo-1594951430999-ea360171a55f",
+      "imageUrl": "https://picsum.photos/seed/book2/400/600",
       "imageHint": "senegalese fabric"
     },
     {
       "id": "book-3",
       "description": "Book Cover 3",
-      "imageUrl": "https://images.unsplash.com/photo-1547471080-774cb532853c",
+      "imageUrl": "https://images.unsplash.com/photo-1552710307-8d1c604d6319?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxpdm9yeSUyMGNvYXN0fGVufDB8fHx8MTc3MDM5MjIwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "ivory coast"
     },
     {
       "id": "book-4",
       "description": "Book Cover 4",
-      "imageUrl": "https://images.unsplash.com/photo-1511556820780-d912e42b4980",
+      "imageUrl": "https://images.unsplash.com/photo-1717934444766-a1e3e2d0f06c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzZW5lZ2FsZXNlJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzcwMzkyMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "senegalese portrait"
     },
     {
       "id": "book-5",
       "description": "Book Cover 5",
-      "imageUrl": "https://images.unsplash.com/photo-1620968984288-ac058869b35a",
+      "imageUrl": "https://images.unsplash.com/photo-1723306008440-8f2318e27dad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb2xvbmlhbCUyMG1hcHxlbnwwfHx8fDE3NzAzOTIyMDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "colonial map"
     },
     {
       "id": "book-6",
       "description": "Book Cover 6",
-      "imageUrl": "https://images.unsplash.com/photo-1634237192134-19a5b3a67a99",
+      "imageUrl": "https://images.unsplash.com/photo-1695142258314-180ea86bdb48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb25nb2xlc2UlMjBhcnR8ZW58MHx8fHwxNzcwMzkyMjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "congolese art"
     },
     {
       "id": "book-7",
       "description": "Book Cover 7",
-      "imageUrl": "https://images.unsplash.com/photo-1578403881967-084f9885be74",
+      "imageUrl": "https://images.unsplash.com/photo-1580715911453-d6d9cffd5771?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx2aW50YWdlJTIwbWFwfGVufDB8fHx8MTc3MDMyMTUyMXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "vintage map"
     },
     {
       "id": "book-8",
       "description": "Book Cover 8",
-      "imageUrl": "https://images.unsplash.com/photo-1552318993-80e9f13f707f",
+      "imageUrl": "https://images.unsplash.com/photo-1682668701024-b6508708a764?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhZnJpY2FuJTIwc2N1bHB0dXJlfGVufDB8fHx8MTc3MDM5MjIwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "african sculpture"
     },
     {
       "id": "book-9",
       "description": "Book Cover 9",
-      "imageUrl": "https://images.unsplash.com/photo-1574717462415-4a539359392c",
+      "imageUrl": "https://images.unsplash.com/photo-1626695436783-d942d5928174?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxnZW9wb2xpdGljYWwlMjBhZnJpY2F8ZW58MHx8fHwxNzcwMzkyMjA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "geopolitical africa"
     },
     {
       "id": "book-10",
       "description": "Book Cover 10",
-      "imageUrl": "https://images.unsplash.com/photo-1632731003450-43842c554a48",
+      "imageUrl": "https://images.unsplash.com/photo-1648268493336-c1f5d73ebff7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhZnJvcGVhbiUyMHBhcmlzfGVufDB8fHx8MTc3MDM5MjIwOHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "afropean paris"
     },
     {
       "id": "book-11",
       "description": "Book Cover 11",
-      "imageUrl": "https://images.unsplash.com/photo-1582200388318-123447d28c67",
+      "imageUrl": "https://images.unsplash.com/photo-1717515185974-b7ecf841295d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YnVya2luYSUyMGZhc298ZW58MHx8fHwxNzcwMzkyMjA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "burkina faso"
     },
     {
       "id": "book-12",
       "description": "Book Cover 12",
-      "imageUrl": "https://images.unsplash.com/photo-1547471080-7cc2d4c0cde5",
+      "imageUrl": "https://images.unsplash.com/photo-1761342614198-09ab5845e0cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb25nbyUyMHJpdmVyfGVufDB8fHx8MTc3MDM5MjIwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "congo river"
     }
   ]
